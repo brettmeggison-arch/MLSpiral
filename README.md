@@ -44,11 +44,11 @@ The reinformcement for the neural network was defined by a custom reward functio
 
 
 
-Each hyper-parameter set was used to train the FFNN on a subset of 70% of total generated points. The 
+Each hyper-parameter set was used to train the FFNN on a subset of 70% of total generated points. The performance was graded on a subset of 20%, final model tested on a 10% subset.
 
 
 
-run initialize separately, then can run gridSearch.ipynb and NNSearchNNA.ipynb files to get either a grid search algorithm for optimal nn hyperparameters or a LTSM algorithm to try and find optimal nn hyperparameters
+use: run initialize separately, then can run gridSearch.ipynb and NNSearchNNA.ipynb files to get either a grid search algorithm for optimal nn hyperparameters or a LTSM algorithm to try and find optimal nn hyperparameters
 
 
 
